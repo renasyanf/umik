@@ -152,14 +152,14 @@ function App() {
       </div>
 
       <header>
-        <h1>Halo Titus</h1>
+        <h1>Untuk Titus</h1>
         <p className="artist"></p>
       </header>
 
       <div className="content">
         <div className="image-section">
           <div className="image-overlay"></div>
-          <img src="/image.jpg" alt="" id="cover-image" />
+          <img src="/umi.jpeg" alt="" id="cover-image" />
           <div className="tears-container">
             {[...Array(3)].map((_, i) => (
               <div key={i} className="tear" style={{
